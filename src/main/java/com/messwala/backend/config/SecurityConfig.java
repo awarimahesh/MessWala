@@ -1,5 +1,5 @@
 package com.messwala.backend.config;
-
+import org.springframework.security.config.Customizer;
 import com.messwala.backend.security.JwtAuthFilter;
 import com.messwala.backend.security.JwtService;
 import org.springframework.context.annotation.Bean;
@@ -30,6 +30,8 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http, JwtService jwtService) throws Exception {
         http
                 .csrf(csrf -> csrf.disable())
+                .csrf(csrf -> csrf.disable())
+                .cors(Customizer.withDefaults())
                 .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .exceptionHandling(e -> e.authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
                 .authorizeHttpRequests(auth -> auth
