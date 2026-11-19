@@ -46,6 +46,7 @@ public class Skip {
 
     public MealType getMealType() { return mealType; }
     public void setMealType(MealType mealType) { this.mealType = mealType; }
+    //
 
     public LocalDateTime getCreatedAt() { return createdAt; }
     public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }
