@@ -1,0 +1,53 @@
+.login-wrap {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 380px;
+    background: #ffffff;
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.login-card h1 {
+    margin: 0 0 4px;
+}
+
+.login-sub {
+    margin: 0 0 16px;
+    color: #666666;
+}
+
+.login-card label {
+    display: block;
+    margin: 12px 0 4px;
+    font-size: 14px;
+}
+
+.login-btn {
+    width: 100%;
+    margin-top: 18px;
+    background: #1f6feb;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+}
+
+.login-btn:hover:not(:disabled) {
+    background: #1a5fd0;
+}
+
+.login-error {
+    background: #fdecea;
+    color: #a12622;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
